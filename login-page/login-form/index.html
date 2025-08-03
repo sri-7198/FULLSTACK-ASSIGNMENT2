@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Centered Login Form</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;       /* Vertical center */
+      justify-content: center;   /* Horizontal center */
+      background: #f4f6fb;
+      font-family: sans-serif;
+    }
+    .login-card {
+      width: 350px;
+      padding: 20px;
+      box-sizing: border-box;         /* Includes padding, border in width */
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      background: #ffffff;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .login-card h2 {
+      text-align: center;
+      margin: 0 0 8px 0;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    label {
+      margin-bottom: 3px;
+      font-size: 15px;
+      color: #333;
+      text-align: left;
+    }
+    input[type="email"],
+    input[type="password"] {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+      width: 100%;
+      box-sizing: border-box;
+      background: #fafbfc;
+    }
+    input[type="email"]:focus,
+    input[type="password"]:focus {
+      outline: none;
+      border-color: #6ca0ff;
+      background: #f0f6ff;
+    }
+    .login-btn {
+      width: 100%;
+      padding: 12px 0;
+      background: #3668fa;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      margin-top: 8px;
+      transition: background 0.2s;
+    }
+    .login-btn:hover {
+      background: #2452cd;
+    }
+    @media (max-width: 400px) {
+      .login-card {
+        width: 94vw;
+        min-width: 0;
+        padding: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <form class="login-card">
+    <h2>Login</h2>
+    <div class="form-group">
+      <label for="email">Email</label>
+      <input type="email" id="email" required>
+    </div>
+    <div class="form-group">
+      <label for="password">Password</label>
+      <input type="password" id="password" required>
+    </div>
+    <button class="login-btn" type="submit">Sign In</button>
+  </form>
+</body>
+</html>
